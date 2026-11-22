@@ -1,0 +1,17 @@
+{
+  "ModKey": "DCVendorClutter.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Stats": {
+      "Version": 0.95
+    },
+    "Author": "creodron",
+    "Description": "Adds much needed clutter to the vendors of Diamond City.",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      }
+    ]
+  }
+}

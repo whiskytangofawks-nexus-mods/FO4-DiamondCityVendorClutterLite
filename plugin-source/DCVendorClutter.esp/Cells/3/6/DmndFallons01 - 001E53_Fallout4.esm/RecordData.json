@@ -2951,591 +2951,6 @@
   "Temporary": [
     {
       "MutagenObjectType": "PlacedObject",
-      "FormKey": "0644D2:Fallout4.esm",
-      "Base": "02FBF9:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Ownership": {
-        "Owner": "002CC6:Fallout4.esm"
-      },
-      "Position": "1068.7458, -528.7633, 69.47135",
-      "Rotation": "0.019750146, 0.020247564, 4.6999903"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B9546:Fallout4.esm",
-      "Base": "02FA4E:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Scale": 1.06,
-      "Position": "1150.9288, -339.16675, 142.89397",
-      "Rotation": "0, 0, 6.2031846"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B9547:Fallout4.esm",
-      "Base": "02FA50:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Scale": 1.06,
-      "Position": "1158.9291, -315.69034, 142.89397",
-      "Rotation": "0, 0, 5.872389"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B9548:Fallout4.esm",
-      "Base": "02FA27:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1148.5674, -343.15268, 142.89397",
-      "Rotation": "0, 0, 6.2031846"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B9549:Fallout4.esm",
-      "Base": "02FA27:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1161.4735, -319.56216, 142.89397",
-      "Rotation": "0, 0, 5.0869803"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B954A:Fallout4.esm",
-      "Base": "02FA27:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1152.1685, -331.1397, 142.89397",
-      "Rotation": "0, 0, 3.0615919"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B954B:Fallout4.esm",
-      "Base": "02FA29:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1148.9211, -335.43005, 142.89397",
-      "Rotation": "0, 0, 6.2031846"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B954C:Fallout4.esm",
-      "Base": "02FACD:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1149.5938, -326.73077, 142.89397",
-      "Rotation": "0, 0, 3.8469796"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B954D:Fallout4.esm",
-      "Base": "035A0D:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1150.7848, -339.10312, 142.89397",
-      "Rotation": "0, 0, 6.2031846"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B954E:Fallout4.esm",
-      "Base": "035A0D:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1158.809, -315.79218, 142.89397",
-      "Rotation": "0, 0, 5.0869803"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B954F:Fallout4.esm",
-      "Base": "035A10:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1148.855, -335.80222, 142.89397",
-      "Rotation": "0, 0, 5.8931775"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B9550:Fallout4.esm",
-      "Base": "035A10:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1149.9036, -326.5144, 142.89397",
-      "Rotation": "0, 0, 3.53699"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B9551:Fallout4.esm",
-      "Base": "035A10:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1152.1685, -331.1397, 142.89397",
-      "Rotation": "0, 0, 5.8931775"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B9555:Fallout4.esm",
-      "Base": "02FAD1:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Scale": 1.06,
-      "Position": "1222.3269, -413.92453, 142.86458",
-      "Rotation": "0, 0, 5.9931846"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B9556:Fallout4.esm",
-      "Base": "02FA27:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1220.848, -418.31522, 142.86458",
-      "Rotation": "0, 0, 5.9931846"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B9557:Fallout4.esm",
-      "Base": "02FA29:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1210.1974, -408.35474, 142.86458",
-      "Rotation": "0, 0, 6.1931853"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B9558:Fallout4.esm",
-      "Base": "035A0D:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1222.1725, -413.89243, 142.86458",
-      "Rotation": "0, 0, 5.9931846"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0B955D:Fallout4.esm",
-      "Base": "035A10:Fallout4.esm",
-      "Layer": "02184C:DCVendorClutter.esp",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1210.1351, -408.72763, 142.8646",
-      "Rotation": "0, 0, 5.883177"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0C642D:Fallout4.esm",
-      "Base": "01F511:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1299.7444, -516.17, 26.393162",
-      "Rotation": "0.0033091442, 6.251476, 2.8156943"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0D3546:Fallout4.esm",
-      "Base": "01F510:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1178.5463, -337.05026, 29.517307",
-      "Rotation": "6.206785, 6.2594504, 2.841307"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0D3557:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "01F518:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1083.6378, -576.0584, -2015.6396",
-      "Rotation": "0, 1.7453292E-06, 5.019998"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0D3558:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "01F510:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "952.84064, -472.33557, -2013.4913",
-      "Rotation": "0, 0, 5.819999"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0D3559:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "01F11C:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1111.2151, -495.15286, -2002.3746",
-      "Rotation": "0, 0, 4.973183"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0D355A:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "01F187:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Scale": 1.11,
-      "Position": "1075.2911, -450.97348, -1991.5306",
-      "Rotation": "0.09191602, 0.08697848, 5.8447776"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0D355B:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "01F48B:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1061.7527, -407.0546, -1994.2853",
-      "Rotation": "0, 0, 4.12318"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0D355C:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "01F187:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1039.577, -375.4399, -1994.2582",
-      "Rotation": "0, 0, 0.21999352"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0D355D:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "01F184:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Scale": 0.83,
-      "Position": "1081.3718, -357.67404, -1994.0657",
-      "Rotation": "0, 0, 5.993181"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0D355E:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "01F11C:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "990.6357, -387.1321, -2002.3746",
-      "Rotation": "0, 0, 2.993182"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0D355F:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "01F11C:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1030.7864, -320.619, -2006.4597",
-      "Rotation": "0, 0, 2.303182"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "12DBD2:Fallout4.esm",
-      "Base": "05BC4F:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Ownership": {
-        "Owner": "002CC6:Fallout4.esm"
-      },
-      "Position": "1158.1304, -395.77863, 65.22676",
-      "Rotation": "0, 0, 0.7700009"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E7E:Fallout4.esm",
-      "Base": "04B6E9:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1218.1007, -451.79095, 66.41617",
-      "Rotation": "0, 0, 5.2331862"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E89:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0711B5:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1419.1465, -46.285423, -1969.4353",
-      "Rotation": "6.2670426, 6.271378, 2.4900944"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E8B:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0CD2A8:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1355.939, -370.2924, -1938.0848",
-      "Rotation": "0.057800066, 0.008281587, 2.6823895"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E8C:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0CD2AA:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1354.9849, -428.58145, -1935.0889",
-      "Rotation": "0.057800066, 0.0082274815, 6.0123887"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E8D:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0CD2A9:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1271.1327, -456.53696, -1934.0095",
-      "Rotation": "0.059735637, 6.2659674, 4.3423877"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E8E:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0CD2AA:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1199.005, -104.070755, -1937.7758",
-      "Rotation": "0.0077073737, 6.2253065, 5.652739"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E8F:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0CD2A7:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1342.3778, 48.203594, -1935.1503",
-      "Rotation": "6.2796125, 0.02234545, 5.763105"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E90:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0CD2AC:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1409.562, -94.100876, -1933.301",
-      "Rotation": "6.266699, 6.2762036, 5.4223886"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E91:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0CD2A8:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1220.4154, -316.51242, -1939.6914",
-      "Rotation": "0, 0, 0.7792022"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E92:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0CD2A7:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1111.1652, -182.85014, -1938.7284",
-      "Rotation": "0, 1.7453292E-06, 4.96239"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E93:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0CD2A7:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1262.2614, -318.02655, -1935.389",
-      "Rotation": "6.2775755, 6.281607, 4.712389"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E94:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0CD2A8:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1509.6145, -103.387985, -1934.4226",
-      "Rotation": "6.2746067, 6.2768426, 4.712389"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E95:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0CD2AB:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1202.9751, 54.758663, -1936.8295",
-      "Rotation": "0, 1.7453292E-06, 1.3699996"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E97:Fallout4.esm",
-      "MajorRecordFlagsRaw": 536870912,
-      "Fallout4MajorRecordFlags": [
-        "0x20000000"
-      ],
-      "VirtualMachineAdapter": {
-        "Scripts": [
-          {
-            "Name": "defaultdisablehavokonload"
-          }
-        ]
-      },
-      "Base": "03B163:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1295.2976, -514.4689, 129.16261",
-      "Rotation": "0, 0, 0.4199995"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E99:Fallout4.esm",
-      "MajorRecordFlagsRaw": 536870912,
-      "Fallout4MajorRecordFlags": [
-        "0x20000000"
-      ],
-      "VirtualMachineAdapter": {
-        "Scripts": [
-          {
-            "Name": "defaultdisablehavokonload"
-          }
-        ]
-      },
-      "Base": "036CD5:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1273.266, -2.617518, 121.673225",
-      "Rotation": "0, 0, 0.6299993"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138E9A:Fallout4.esm",
-      "MajorRecordFlagsRaw": 536870912,
-      "Fallout4MajorRecordFlags": [
-        "0x20000000"
-      ],
-      "VirtualMachineAdapter": {
-        "Scripts": [
-          {
-            "Name": "defaultdisablehavokonload"
-          }
-        ]
-      },
-      "Base": "03B163:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1425.2522, -367.85693, 294.78714",
-      "Rotation": "0, 0, 5.7431855"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138EA9:Fallout4.esm",
-      "Base": "059B15:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "965.09735, -433.17133, 105.999115",
-      "Rotation": "6.283168, 6.283166, 6.2797785"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138EAB:Fallout4.esm",
-      "Base": "05D8F8:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1198.7142, -526.96234, 65.69903",
-      "Rotation": "0, 0, 0.89318967"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138EB1:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0330EE:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1193.2415, -378.59503, -2015.3114",
-      "Rotation": "0, 0, 6.093185"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138EB2:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0330EE:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1200.9043, -386.4156, -2015.3114",
-      "Rotation": "0, 0, 5.533186"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138EB3:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0330EE:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1209.0513, -399.56992, -2015.3115",
-      "Rotation": "0, 0, 1.9599994"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138EB4:Fallout4.esm",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "0330EE:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "1224.2341, -402.42612, -2042.8114",
-      "Rotation": "0, 0, 5.333185"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "138EB9:Fallout4.esm",
-      "Base": "0330EE:Fallout4.esm",
-      "LocationReference": "00395E:Fallout4.esm",
-      "Position": "974.585, -519.8409, 66.01248",
-      "Rotation": "0, 0, 0.65000075"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
       "FormKey": "000804:DCVendorClutter.esp",
       "MajorRecordFlagsRaw": 1073741824,
       "Fallout4MajorRecordFlags": [
@@ -6638,6 +6053,591 @@
       "Base": "10B0F2:Fallout4.esm",
       "Layer": "003DD4:DCVendorClutter.esp",
       "Position": "1030.8116, -447.23508, 161.05334"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0644D2:Fallout4.esm",
+      "Base": "02FBF9:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Ownership": {
+        "Owner": "002CC6:Fallout4.esm"
+      },
+      "Position": "1068.7458, -528.7633, 69.47135",
+      "Rotation": "0.019750146, 0.020247564, 4.6999903"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B9546:Fallout4.esm",
+      "Base": "02FA4E:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Scale": 1.06,
+      "Position": "1150.9288, -339.16675, 142.89397",
+      "Rotation": "0, 0, 6.2031846"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B9547:Fallout4.esm",
+      "Base": "02FA50:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Scale": 1.06,
+      "Position": "1158.9291, -315.69034, 142.89397",
+      "Rotation": "0, 0, 5.872389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B9548:Fallout4.esm",
+      "Base": "02FA27:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1148.5674, -343.15268, 142.89397",
+      "Rotation": "0, 0, 6.2031846"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B9549:Fallout4.esm",
+      "Base": "02FA27:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1161.4735, -319.56216, 142.89397",
+      "Rotation": "0, 0, 5.0869803"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B954A:Fallout4.esm",
+      "Base": "02FA27:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1152.1685, -331.1397, 142.89397",
+      "Rotation": "0, 0, 3.0615919"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B954B:Fallout4.esm",
+      "Base": "02FA29:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1148.9211, -335.43005, 142.89397",
+      "Rotation": "0, 0, 6.2031846"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B954C:Fallout4.esm",
+      "Base": "02FACD:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1149.5938, -326.73077, 142.89397",
+      "Rotation": "0, 0, 3.8469796"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B954D:Fallout4.esm",
+      "Base": "035A0D:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1150.7848, -339.10312, 142.89397",
+      "Rotation": "0, 0, 6.2031846"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B954E:Fallout4.esm",
+      "Base": "035A0D:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1158.809, -315.79218, 142.89397",
+      "Rotation": "0, 0, 5.0869803"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B954F:Fallout4.esm",
+      "Base": "035A10:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1148.855, -335.80222, 142.89397",
+      "Rotation": "0, 0, 5.8931775"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B9550:Fallout4.esm",
+      "Base": "035A10:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1149.9036, -326.5144, 142.89397",
+      "Rotation": "0, 0, 3.53699"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B9551:Fallout4.esm",
+      "Base": "035A10:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1152.1685, -331.1397, 142.89397",
+      "Rotation": "0, 0, 5.8931775"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B9555:Fallout4.esm",
+      "Base": "02FAD1:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Scale": 1.06,
+      "Position": "1222.3269, -413.92453, 142.86458",
+      "Rotation": "0, 0, 5.9931846"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B9556:Fallout4.esm",
+      "Base": "02FA27:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1220.848, -418.31522, 142.86458",
+      "Rotation": "0, 0, 5.9931846"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B9557:Fallout4.esm",
+      "Base": "02FA29:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1210.1974, -408.35474, 142.86458",
+      "Rotation": "0, 0, 6.1931853"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B9558:Fallout4.esm",
+      "Base": "035A0D:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1222.1725, -413.89243, 142.86458",
+      "Rotation": "0, 0, 5.9931846"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0B955D:Fallout4.esm",
+      "Base": "035A10:Fallout4.esm",
+      "Layer": "02184C:DCVendorClutter.esp",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1210.1351, -408.72763, 142.8646",
+      "Rotation": "0, 0, 5.883177"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0C642D:Fallout4.esm",
+      "Base": "01F511:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1299.7444, -516.17, 26.393162",
+      "Rotation": "0.0033091442, 6.251476, 2.8156943"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0D3546:Fallout4.esm",
+      "Base": "01F510:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1178.5463, -337.05026, 29.517307",
+      "Rotation": "6.206785, 6.2594504, 2.841307"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0D3557:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01F518:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1083.6378, -576.0584, -2015.6396",
+      "Rotation": "0, 1.7453292E-06, 5.019998"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0D3558:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01F510:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "952.84064, -472.33557, -2013.4913",
+      "Rotation": "0, 0, 5.819999"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0D3559:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01F11C:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1111.2151, -495.15286, -2002.3746",
+      "Rotation": "0, 0, 4.973183"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0D355A:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01F187:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Scale": 1.11,
+      "Position": "1075.2911, -450.97348, -1991.5306",
+      "Rotation": "0.09191602, 0.08697848, 5.8447776"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0D355B:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01F48B:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1061.7527, -407.0546, -1994.2853",
+      "Rotation": "0, 0, 4.12318"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0D355C:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01F187:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1039.577, -375.4399, -1994.2582",
+      "Rotation": "0, 0, 0.21999352"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0D355D:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01F184:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Scale": 0.83,
+      "Position": "1081.3718, -357.67404, -1994.0657",
+      "Rotation": "0, 0, 5.993181"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0D355E:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01F11C:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "990.6357, -387.1321, -2002.3746",
+      "Rotation": "0, 0, 2.993182"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0D355F:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01F11C:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1030.7864, -320.619, -2006.4597",
+      "Rotation": "0, 0, 2.303182"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "12DBD2:Fallout4.esm",
+      "Base": "05BC4F:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Ownership": {
+        "Owner": "002CC6:Fallout4.esm"
+      },
+      "Position": "1158.1304, -395.77863, 65.22676",
+      "Rotation": "0, 0, 0.7700009"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E7E:Fallout4.esm",
+      "Base": "04B6E9:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1218.1007, -451.79095, 66.41617",
+      "Rotation": "0, 0, 5.2331862"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E89:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0711B5:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1419.1465, -46.285423, -1969.4353",
+      "Rotation": "6.2670426, 6.271378, 2.4900944"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E8B:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0CD2A8:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1355.939, -370.2924, -1938.0848",
+      "Rotation": "0.057800066, 0.008281587, 2.6823895"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E8C:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0CD2AA:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1354.9849, -428.58145, -1935.0889",
+      "Rotation": "0.057800066, 0.0082274815, 6.0123887"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E8D:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0CD2A9:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1271.1327, -456.53696, -1934.0095",
+      "Rotation": "0.059735637, 6.2659674, 4.3423877"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E8E:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0CD2AA:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1199.005, -104.070755, -1937.7758",
+      "Rotation": "0.0077073737, 6.2253065, 5.652739"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E8F:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0CD2A7:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1342.3778, 48.203594, -1935.1503",
+      "Rotation": "6.2796125, 0.02234545, 5.763105"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E90:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0CD2AC:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1409.562, -94.100876, -1933.301",
+      "Rotation": "6.266699, 6.2762036, 5.4223886"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E91:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0CD2A8:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1220.4154, -316.51242, -1939.6914",
+      "Rotation": "0, 0, 0.7792022"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E92:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0CD2A7:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1111.1652, -182.85014, -1938.7284",
+      "Rotation": "0, 1.7453292E-06, 4.96239"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E93:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0CD2A7:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1262.2614, -318.02655, -1935.389",
+      "Rotation": "6.2775755, 6.281607, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E94:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0CD2A8:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1509.6145, -103.387985, -1934.4226",
+      "Rotation": "6.2746067, 6.2768426, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E95:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0CD2AB:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1202.9751, 54.758663, -1936.8295",
+      "Rotation": "0, 1.7453292E-06, 1.3699996"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E97:Fallout4.esm",
+      "MajorRecordFlagsRaw": 536870912,
+      "Fallout4MajorRecordFlags": [
+        "0x20000000"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "defaultdisablehavokonload"
+          }
+        ]
+      },
+      "Base": "03B163:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1295.2976, -514.4689, 129.16261",
+      "Rotation": "0, 0, 0.4199995"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E99:Fallout4.esm",
+      "MajorRecordFlagsRaw": 536870912,
+      "Fallout4MajorRecordFlags": [
+        "0x20000000"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "defaultdisablehavokonload"
+          }
+        ]
+      },
+      "Base": "036CD5:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1273.266, -2.617518, 121.673225",
+      "Rotation": "0, 0, 0.6299993"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138E9A:Fallout4.esm",
+      "MajorRecordFlagsRaw": 536870912,
+      "Fallout4MajorRecordFlags": [
+        "0x20000000"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "defaultdisablehavokonload"
+          }
+        ]
+      },
+      "Base": "03B163:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1425.2522, -367.85693, 294.78714",
+      "Rotation": "0, 0, 5.7431855"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138EA9:Fallout4.esm",
+      "Base": "059B15:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "965.09735, -433.17133, 105.999115",
+      "Rotation": "6.283168, 6.283166, 6.2797785"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138EAB:Fallout4.esm",
+      "Base": "05D8F8:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1198.7142, -526.96234, 65.69903",
+      "Rotation": "0, 0, 0.89318967"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138EB1:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0330EE:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1193.2415, -378.59503, -2015.3114",
+      "Rotation": "0, 0, 6.093185"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138EB2:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0330EE:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1200.9043, -386.4156, -2015.3114",
+      "Rotation": "0, 0, 5.533186"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138EB3:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0330EE:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1209.0513, -399.56992, -2015.3115",
+      "Rotation": "0, 0, 1.9599994"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138EB4:Fallout4.esm",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0330EE:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "1224.2341, -402.42612, -2042.8114",
+      "Rotation": "0, 0, 5.333185"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "138EB9:Fallout4.esm",
+      "Base": "0330EE:Fallout4.esm",
+      "LocationReference": "00395E:Fallout4.esm",
+      "Position": "974.585, -519.8409, 66.01248",
+      "Rotation": "0, 0, 0.65000075"
     }
   ],
   "MajorFlags": [
