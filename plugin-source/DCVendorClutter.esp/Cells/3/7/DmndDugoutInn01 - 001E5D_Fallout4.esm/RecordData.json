@@ -25889,7 +25889,7 @@
         {
           "Unused": "0x9DA409",
           "Position": "0.0029296875, 0.0087890625, 1.6655884",
-          "Rotation": "-0, -0, 1.7475158E-07"
+          "Rotation": "0, 0, 1.7475158E-07"
         }
       ],
       "LocationReference": "00395C:Fallout4.esm",
@@ -25919,7 +25919,7 @@
         {
           "Unused": "0x9DA409",
           "Position": "0.001953125, -0.005126953, 1.6766357",
-          "Rotation": "-0, -0, 1.907094E-06"
+          "Rotation": "0, 0, 1.907094E-06"
         }
       ],
       "LocationReference": "00395C:Fallout4.esm",
@@ -25974,7 +25974,7 @@
         {
           "Unused": "0x9DA409",
           "Position": "0.0008544922, -0.0053710938, 1.6766357",
-          "Rotation": "-0, -0, 1.7475158E-07"
+          "Rotation": "0, 0, 1.7475158E-07"
         }
       ],
       "LocationReference": "00395C:Fallout4.esm",
@@ -26016,7 +26016,7 @@
         {
           "Unused": "0x9DA409",
           "Position": "0, 0.00390625, 1.6766968",
-          "Rotation": "-0, -0, 1.3111264E-06"
+          "Rotation": "0, 0, 1.3111264E-06"
         }
       ],
       "LocationReference": "00395C:Fallout4.esm",
@@ -26035,7 +26035,7 @@
         {
           "Unused": "0x9DA409",
           "Position": "0.00048828125, -0.0056152344, 1.6766357",
-          "Rotation": "-0, -0, 1.1919333E-07"
+          "Rotation": "0, 0, 1.1919333E-07"
         }
       ],
       "LocationReference": "00395C:Fallout4.esm",
@@ -26181,7 +26181,7 @@
       "RagdollData": [
         {
           "Unused": "0x009B41",
-          "Rotation": "-0, -0, 5.9596665E-08"
+          "Rotation": "0, 0, 5.9596665E-08"
         }
       ],
       "LocationReference": "00395C:Fallout4.esm",
